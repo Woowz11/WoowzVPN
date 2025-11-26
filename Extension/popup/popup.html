@@ -4,7 +4,8 @@
     <meta charset="utf-8">
     <style>
         body {
-            width: 500px;
+            width: 300px;
+			height: 200px;
             padding: 10px;
             font-family: Arial, sans-serif;
         }
@@ -22,10 +23,15 @@
     </style>
 </head>
 <body>
-    <h1>Привет!</h1>
-    <button id="myButton">Нажми меня</button>
+    <center>
+		<h1>WoowzVPN</h1>
+		<input id="IPandPort" type="text" placeholder="???.???.???.???:????"></input><br>
+		<br>
+		<button id="Start">START</button><br>
+		<br>
+		<button id="Stop">RESET</button>
+	</center>
 
-    <!-- Подключаем скрипт -->
-    <script src="popup.js"></script>
+    <script src="popup.js" defer></script>
 </body>
 </html>
